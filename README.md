@@ -6,6 +6,32 @@ Matching bank lines to invoices takes up much of a month-end close. An auditor o
 
 Standard library only. Python 3.9+.
 
+## See it run
+
+![Terminal: matching a Norma 43 bank statement against Spanish invoices, with a reason for each match](docs/images/es.png)
+
+1. **Summary:** 6 of 8 bank lines matched to 8 of 13 invoices, counted by rule.
+2. **Reference match:** the transfer text names the invoice number and the amount is equal.
+3. **Partial payment:** 1,000.00 paid against FRA-2026-0103, with 1,420.00 still owed; a later transfer closes it.
+4. **Combined:** one transfer pays three invoices that add up exactly.
+5. **Needs a person:** two invoices fit this line equally well, so nothing is matched.
+6. **Item checks:** a likely duplicate invoice and a tax id that fails its check letter.
+7. **Seal:** the hash of the run record written to `run.json`.
+
+![Terminal: matching a US bank CSV against a ledger, with a card fee and a Stripe payout](docs/images/us.png)
+
+1. **Fee rule:** the bank got 990.00 less a 29.00 card fee, inside the 3.5% + 0.50 default.
+2. **Stripe payout:** one payout matches three charges after their known fees.
+3. **Unmatched:** a deposit with nothing to match stays open.
+
+![Terminal: verify passes on the original run and fails when the record or an input file is changed](docs/images/verify.png)
+
+1. **Replay:** the same files and rules give the same result.
+2. **Edited record:** changing an amount inside `run.json` breaks the seal.
+3. **Changed input:** a different invoices file no longer matches the hash stored in the run.
+
+Reproduce with the Quick start commands below; the last image edits copies of `run.json` and `facturas.csv` with `sed` before running `verify`.
+
 ## What it reads
 
 - **Spanish bank statements in Norma 43 (AEB Cuaderno 43).** Footer counts and totals are checked against the movements, so a cut or edited file is caught before matching.
