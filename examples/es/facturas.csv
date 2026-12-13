@@ -1,0 +1,14 @@
+id;date;amount;kind;counterparty;tax_id
+FRA-2026-0101;02/11/2026;1.210,00;receivable;Talleres Ruiz SL;B12345674
+FRA-2026-0102;04/11/2026;605,00;receivable;Ana Martin Lopez;12345678Z
+FRA-2026-0103;06/11/2026;2.420,00;receivable;Panaderia Sol SL;B87654323
+FRA-2026-0104;07/11/2026;363,00;receivable;Hostal Mar SL;B11111119
+FRA-2026-0105;07/11/2026;484,00;receivable;Hostal Mar SL;B11111119
+FRA-2026-0106;08/11/2026;242,00;receivable;Hostal Mar SL;B11111119
+FRA-2026-0107;10/11/2026;300,00;receivable;Clinica Vet Norte SL;B22222228
+FRA-2026-0108;11/11/2026;300,00;receivable;Estudio Lima SL;B33333337
+FRA-2026-0109;14/11/2026;1.815,00;receivable;Talleres Ruiz SL;B12345674
+REC-ENDESA-11;15/11/2026;96,80;payable;Endesa Energia SAU;A81948077
+FRA-2026-0110;20/11/2026;726,00;receivable;Ana Martin Lopez;12345678Z
+FRA-2026-0110B;21/11/2026;726,00;receivable;Ana Martin Lopez;12345678Z
+FRA-2026-0111;25/11/2026;150,00;receivable;Bar Puerto;X1234567A

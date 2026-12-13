@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recon-core"
+version = "0.1.0"
+description = "Deterministic bank-to-ledger matching with a reason for every match"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ryan Shankar"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+recon-core = "reconcore.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["reconcore*"]

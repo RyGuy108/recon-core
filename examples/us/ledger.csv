@@ -1,0 +1,9 @@
+id,date,amount,fee,ref,counterparty,kind
+ch_001,2026-11-03,120.00,3.78,ch_001,stripe,receivable
+ch_002,2026-11-03,45.00,1.61,ch_002,stripe,receivable
+ch_003,2026-11-04,310.00,9.29,ch_003,stripe,receivable
+INV-1042,2026-11-01,"4,800.00",,INV-1042,Northwind Inc,receivable
+INV-1043,2026-11-06,"2,150.00",,INV-1043,Contoso LLC,receivable
+INV-1044,2026-11-09,990.00,,INV-1044,Fabrikam,receivable
+BILL-77,2026-11-10,"1,200.00",,BILL-77,AWS,payable
+INV-1045,2026-11-20,640.00,,INV-1045,Litware,receivable
